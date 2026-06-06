@@ -24,6 +24,8 @@ order: 4
 ### **[ Competition ]**
 - DiceCTF 2026 Finalist ( Team_ teamh4c)
 - Codegate 2026 Finalist ( Team_ TeamH4C )
+- MidnightSunCTF 2026. 2nd place ( Team_ TeamH4C )
+- TJCTF 2026, 3rd place ( Team_ TeamH4C )
 - BreatTheSyntax CTF, 1st place ( Team_ TeamH4C )
 - VishwaCTF 2026, 1st place ( Team_ TeamH4C )
 - pingCTF 2026, 2nd place ( Team_ TeamH4C )
