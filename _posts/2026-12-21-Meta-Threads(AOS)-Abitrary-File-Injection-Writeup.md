@@ -34,7 +34,7 @@ This vulnerability falls under `CWE-290(Authentication Bypass by Spoofing)` and 
 | Classification | CWE-290. The exported Activity is a prerequisite for the attack path |
 
 ## 3. Analysis
-
+---
 ### 3.1 Code Flow Summary
 
 ![Threads code flow]({{ '/assets/img/meta_thread_writeup/thread_codeflow.png' | relative_url }})
@@ -209,6 +209,7 @@ The code at #5 is the core of the issue. When `buildShareSourceInfo()` is called
 At #6, the type of media received by Threads is determined, and its metadata is saved at #7. Other code then copies this metadata to the app’s internal storage.
 
 ## 4. PoC App
+---
 ```java
 PocActivity.java
 Uri payloadUri = Uri.parse("content://" + PocPayloadProvider.AUTHORITY + "/" + PocPayloadProvider.PAYLOAD_NAME);
@@ -230,7 +231,16 @@ if (spoofReferrer) {
 The code above contains the core logic for triggering the vulnerability in Threads. It sets the `File Uri`, `APPLICATION_ID`, and `Referrer` values required by the app. The attacker can supply the malicious file they want to inject, setting its extension to `mp4`.
 
 ## 5. Demo Video
+---
 <video controls playsinline style="max-width: 100%;">
   <source src="{{ '/assets/videos/thread_writeup/meta_threads_v436.0.0.44.75_unauthorized_file_Injection_poc.mov' | relative_url }}"
           type="video/mp4">
 </video>
+
+## 6. Personal Note
+---
+![Threads code flow]({{ '/assets/img/meta_thread_writeup/chat.png' | relative_url }})
+
+Meta confirmed the issue as a vulnerability, but it was not eligible for a bounty and did not receive a CVE. Understanding the mitigations and complex logic in Meta’s products remains an interesting challenge for a security researcher.
+
+As AI becomes central to software development, finding logic bugs appears to require a deeper understanding of the overall architecture than before.
