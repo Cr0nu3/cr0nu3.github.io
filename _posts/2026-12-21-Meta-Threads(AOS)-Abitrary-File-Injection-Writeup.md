@@ -23,6 +23,7 @@ This vulnerability falls under `CWE-290(Authentication Bypass by Spoofing)` and 
 
 ## 2. Information
 ---
+
 | Item | Details |
 |---|---|
 | Product | Threads for Android (com.instagram.barcelona) |
