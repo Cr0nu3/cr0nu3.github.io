@@ -28,7 +28,7 @@ This vulnerability falls under `CWE-290(Authentication Bypass by Spoofing)` and 
 |---|---|
 | Product | Threads for Android (com.instagram.barcelona) |
 | Vulnerable Entry Point | ClipsThreadShareHandlerActivity |
-| Affected Version | App: v436.0.0.44.75(APK) / Device: Android 17(API 37) |
+| Affected Version | App: v436.0.0.44.75(APK) / Device: Android 17(API 37, Latest Version) |
 | Attacker Prerequisites | An ordinary third-party app installed on the device |
 | Attacker-Controlled Values | Intent.EXTRA_REFERRER_NAME, content URI |
 | Confirmed Impact | Arbitrary file writes to the app’s private internal storage |
