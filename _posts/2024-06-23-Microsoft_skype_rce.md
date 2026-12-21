@@ -4,7 +4,7 @@ description: >-
   Bug Bounty Writeup
 author: Cronus
 date: 2024-06-23 18:26:00 
-categories: [Bug bounty]
+categories: [Security, Bug bounty]
 tags: [Bug Bounty]
 pin: true
 image:
