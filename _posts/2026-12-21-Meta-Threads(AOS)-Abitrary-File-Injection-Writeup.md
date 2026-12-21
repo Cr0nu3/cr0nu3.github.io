@@ -3,7 +3,7 @@ title: Meta Threads(AOS) Arbitrary File Injeciton Writeup
 description: >-
   This is a post describe how to trigger Arbitrary File Injection in Threads Android App
 author: Cronus
-date: 2026-12-21 10:17:00 
+date: 2026-12-21 10:17:00 +0900
 categories: [Security, Bug Bounty]
 tags: [1-Day]
 pin: True
