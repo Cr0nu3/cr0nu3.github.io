@@ -241,6 +241,6 @@ The code above contains the core logic for triggering the vulnerability in Threa
 ---
 ![Threads code flow]({{ '/assets/img/meta_thread_writeup/chat.png' | relative_url }})
 
-Meta confirmed the issue as a vulnerability, but it was not eligible for a bounty and did not receive a CVE. Understanding the mitigations and complex logic in Meta’s products remains an interesting challenge for a security researcher.
+Meta confirmed the issue as a vulnerability, but it was not eligible for a bounty. Btw, Understanding the mitigations and complex logic in Meta’s products remains an interesting challenge for a security researcher.
 
 As AI becomes central to software development, finding logic bugs appears to require a deeper understanding of the overall architecture than before.
