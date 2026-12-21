@@ -160,7 +160,7 @@ public static final ExternalShareSourceInfo buildShareSourceInfo(Activity activi
         sourcePackage = activity.getCallingPackage();
         if (sourcePackage != null) {
             if (sourcePackage.length() == 0) {
-                # 
+                // #5 
                 Uri referrer = activity.getReferrer(); // getReferrer() -> Check `android-app://com.instagram.barcelona`
                 sourcePackage = referrer != null ? referrer.getAuthority() : null; // getAuthority() -> Check `com.instagram.barcelona`
             }
