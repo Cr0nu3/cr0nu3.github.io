@@ -7,10 +7,10 @@ order: 4
 ## | <u>Eric Kim</u>
 
 ### **[ Interests ]**
-- WEB Security
-- Android Application
-- LLM Research: Security for AI & AI for Security
 - Red Teaming
+- Penetration Testing
+- WEB & Android App Security
+- Security for AI & AI for Security
 
 ### **[ Affiliation ]**
 - Best of Best 13th (KITRI)
@@ -19,27 +19,33 @@ order: 4
 - Undergrad @ __SCH__ , Information Security Major
 
 ### **[ Talks ]**
+- Sincon2026, "Your AI Can’t Hack Android Apps, Yet: Bridging the Gap from Clues to Exploits", Main Speaker
+- Sincon2026, "Stop Guessing, Start Hunting: Turning Threat Models into Hunt Hypotheses with LLMs"
 - Defcamp2025, "Let’s make the LLM a Defector: Deceiving LLM into Attacking its Own Agent through natural language", Expert Session
 
 ### **[ Bug Bounty ]**
+
+#### Hall of Fame
+- 2026: Naver, Toss, Kakao
+
 #### <u>Microsoft Skype</u>
-- [RCE](https://github.com/Cr0nu3/RCE_Exploit_in_Microsoft_Skype) (Valid report but no bounty or CVE)
+- [RCE](https://github.com/Cr0nu3/RCE_Exploit_in_Microsoft_Skype)
 
 #### <u>CVEs</u>
 - CVE-2026-22201, CVE-2026-22202, CVE-2026-22203, CVE-2026-22205, CVE-2026-22206
-- CVE-2026-22207, CVE-2025-0184, CVE-2025-29188, CVE-2025-29189, CVE-2025-50538
-- CVE-2024-4433, CVE-2024-11824, CVE-2024-11850, CVE-2024-11958, CVE-2024-12704,
-- CVE-2024-12909, CVE-2024-12910, CVE-2024-12911, CVE-2024-14021, CVE-2024-30545,
-- CVE-2024-30553, CVE-2024-30554, CVE-2024-31119, CVE-2024-31344, CVE-2024-31387,
-- CVE-2024-32083, CVE-2024-32428, CVE-2024-32591, CVE-2024-32958, CVE-2024-33943,
-- CVE-2024-34423, CVE-2024-34426, CVE-2024-34790, CVE-2024-34797, CVE-2024-35639,
-- CVE-2024-35640, CVE-2024-35642, CVE-2024-35752, CVE-2024-35756, CVE-2024-37523,
-- CVE-2024-37536, CVE-2024-37549, CVE-2024-37558, CVE-2024-38689, CVE-2024-38724,
-- CVE-2024-38738, CVE-2024-43347
+- CVE-2026-22207, CVE-2026-133615, CVE-2026-144630(SVE-2026-5643), CVE-2025-0184
+- CVE-2025-29188, CVE-2025-29189, CVE-2025-50538, CVE-2024-4433, CVE-2024-11824
+- CVE-2024-11850, CVE-2024-11958, CVE-2024-12704, CVE-2024-12909, CVE-2024-12910
+- CVE-2024-12911, CVE-2024-14021, CVE-2024-30545, CVE-2024-30553, CVE-2024-30554
+- CVE-2024-31119, CVE-2024-31344, CVE-2024-31387, CVE-2024-32083, CVE-2024-32428
+- CVE-2024-32591, CVE-2024-32958, CVE-2024-33943, CVE-2024-34423, CVE-2024-34426
+- CVE-2024-34790, CVE-2024-34797, CVE-2024-35639, CVE-2024-35640, CVE-2024-35642
+- CVE-2024-35752, CVE-2024-35756, CVE-2024-37523, CVE-2024-37536, CVE-2024-37549
+- CVE-2024-37558, CVE-2024-38689, CVE-2024-38724, CVE-2024-38738, CVE-2024-43347
 
-#### Naver, KAKAO, Toss
+#### Naver, Toss, Kakao Corp
 - NBB-2026-0260 (Naver), TBB-26376(Toss)
-- KV-2026-353, KV-2026-355, KV-2026-357, KV-2026-359 (KAKAO)
+- KV-2026-346, KV-2026-353, KV-2026-355, KV-2026-357, KV-2026-359, KV-2026-360 (KAKAO)
 
 #### <u>KVEs</u>
 - KVE-2025-0750, KVE-2025-0767, KVE-2025-0796
@@ -51,6 +57,7 @@ order: 4
 - DiceCTF 2026 Finalist ( Team_ teamh4c)
 - Codegate 2026 Finalist ( Team_ TeamH4C )
 - MidnightSunCTF 2026. 2nd place ( Team_ TeamH4C )
+- SekaiCTF 2026, 1st place place ( Team_ TeamH4C )
 - TJCTF 2026, 3rd place ( Team_ TeamH4C )
 - BreatTheSyntax CTF, 1st place ( Team_ TeamH4C )
 - VishwaCTF 2026, 1st place ( Team_ TeamH4C )
